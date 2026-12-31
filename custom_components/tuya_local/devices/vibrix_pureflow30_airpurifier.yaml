@@ -3,6 +3,9 @@ products:
   - id: igqljfdcj6hwjjir
     manufacturer: Vibrix
     model: PureFlow30
+  - id: rnjogo4ndne8op3f
+    manufacturer: Dhyala
+    model: KJ03
 entities:
   - entity: fan
     translation_key: air_purifier
@@ -49,6 +52,7 @@ entities:
     dps:
       - id: 6
         type: boolean
+        optional: true
         name: switch
   - entity: lock
     translation_key: child_lock
